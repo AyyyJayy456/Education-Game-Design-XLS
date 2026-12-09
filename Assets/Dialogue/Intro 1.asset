@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a778add16b8e2ce489631ab9c3cec62c, type: 3}
+  m_Name: Intro 1
+  m_EditorClassIdentifier: 
+  pauseGameplay: 1
+  autoAdvance: 1
+  autoAdvanceDelay: 3
+  lines:
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: 'Satisfactory. '
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: "Now let us test your aim, soldier. You should see what appears to be a
+      normal cell, but after implantation of a special gene. You will be able to
+      recognize that the cell is in fact a leukemia cell.\r"
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: "Your main goal is to prevent these leukemia cells from multiplying and
+      thus, causing overcrowding.\r\n\r"
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: Move the mouse in order to aim

@@ -14,6 +14,8 @@ public class EnemyMovement : MonoBehaviour
     // Bottom Collider
     [SerializeField] Transform bottomCollider;
 
+    [HideInInspector] public bool wasBreached = false;
+
     void Awake()
     {
         enemyRigidbody = GetComponent<Rigidbody2D>();
@@ -21,8 +23,11 @@ public class EnemyMovement : MonoBehaviour
 
     void Start()
     {
-        manager = GameObject.Find("GameManager").GetComponent<GameManager>();
-        bottomCollider = GameObject.FindGameObjectWithTag("Bottom").transform;
+        GameObject gmObj = GameObject.Find("GameManager");
+        if (gmObj != null)
+        {
+            manager = gmObj.GetComponent<GameManager>();
+        }
     }
 
     // Update is called once per frame
@@ -33,15 +38,13 @@ public class EnemyMovement : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D collision)
     {
-        // If the enemy reaches the bottom of the screen
-        if(collision.Equals(bottomCollider.GetComponent<BoxCollider2D>()))
+        if (collision.CompareTag("Bottom"))
         {
-            manager.IncreaseBreached();
+            if (manager != null)
+            {
+                manager.IncreaseBreached();
+            }
             Destroy(gameObject);
         }
-        // else if(collision.CompareTag("Bullet"))
-        // {
-        //     manager.IncreaseKilled();
-        // }
     }
 }

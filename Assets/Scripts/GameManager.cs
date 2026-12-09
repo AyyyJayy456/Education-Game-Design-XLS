@@ -25,6 +25,10 @@ public class GameManager : MonoBehaviour
     [Header("Spawner Reference")]
     [SerializeField] private EnemySpawning spawner;
 
+    [Header("Stage Dialogue")]
+    [SerializeField] private DialogueSequence introDialogue;
+    [SerializeField] private DialogueSequence victoryDialogue;
+
     [Header("Results UI")]
     [SerializeField] private GameObject resultsPanel;
     [SerializeField] private TextMeshProUGUI resultsTitleText;
@@ -38,8 +42,8 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
-        // Ensure game runs at normal speed on start/restart
-        Time.timeScale = 1f;
+        if (!DialogueV2.IsDialogueActive)
+            Time.timeScale = 1f;
 
         if (spawner == null)
         {
@@ -51,6 +55,11 @@ public class GameManager : MonoBehaviour
         if (resultsPanel != null) resultsPanel.SetActive(false);
 
         UpdateUI();
+
+        if (introDialogue != null && DialogueV2.Instance != null)
+        {
+            DialogueV2.Instance.PlaySequence(introDialogue);
+        }
     }
 
     private void Update()
@@ -139,13 +148,21 @@ public class GameManager : MonoBehaviour
             spawner.SetSpawning(false);
         }
 
-        if (victoryPanel != null)
+        if (victoryDialogue != null && DialogueV2.Instance != null)
         {
-            victoryPanel.SetActive(true);
+            // Show the victory panel right after the victory dialogue finishes
+            UnityEngine.Events.UnityAction showVictoryAfterDialogue = null;
+            showVictoryAfterDialogue = () =>
+            {
+                DialogueV2.Instance.onDialogStop.RemoveListener(showVictoryAfterDialogue);
+                ShowVictoryPanel();
+            };
+            DialogueV2.Instance.onDialogStop.AddListener(showVictoryAfterDialogue);
+            DialogueV2.Instance.PlaySequence(victoryDialogue);
         }
         else
         {
-            Debug.Log("[GameManager] Victory! Quota satisfied.");
+            ShowVictoryPanel();
         }
 
         // Pause physics and gameplay while panel is displayed
@@ -208,5 +225,19 @@ public class GameManager : MonoBehaviour
     {
         failureRequirement = num;
         UpdateUI();
+    }
+    private void ShowVictoryPanel()
+    {
+        if (victoryPanel != null)
+            victoryPanel.SetActive(true);
+        else
+            Debug.Log("[GameManager] Victory! Quota satisfied.");
+
+        Time.timeScale = 0f;
+    }
+    public void ForceTutorialVictory()
+    {
+        if (isGameOver) return;
+        TriggerVictory();
     }
 }

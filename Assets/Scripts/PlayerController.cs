@@ -21,6 +21,12 @@ public class PlayerController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (PauseManager.isPaused || DialogueV2.IsDialogueActive)
+        {
+            rb.velocity = Vector2.zero;
+            return;
+        }
+
         if (PauseManager.isPaused) return;
 
         rb.velocity = new Vector2(Input.GetAxis("Horizontal"), Input.GetAxis("Vertical")) * moveSpeed;
