@@ -67,7 +67,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 8f2ad3c87f6c23b4bbafc97085e37791, type: 3}
+  m_Sprite: {fileID: -8885236207624354585, guid: ef3a126f01ae4894f867075ad237e9d9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -90,9 +90,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   textComponent: {fileID: 986114975775890062}
-  speakerText: {fileID: 986114975775890062}
-  portraitImage: {fileID: 0}
-  textSpeed: 0.04
+  lines:
+  - 
+  - 
+  - 
+  textSpeed: 0.1
   onDialogStop:
     m_PersistentCalls:
       m_Calls:
