@@ -13,23 +13,32 @@ public class CancerCell : MonoBehaviour
 
     GameManager manager;
 
+    [SerializeField] List<GameObject> sprites = new List<GameObject>();
+
     // Start is called before the first frame update
     void Start()
     {
         sr = GetComponent<SpriteRenderer>();
         manager = FindAnyObjectByType<GameManager>();
+
+        foreach (GameObject sprite in sprites)
+        {
+            sprite.SetActive(false);
+        }
+
+        sprites[Random.Range(0,sprites.Count)].SetActive(true);
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     public void TakeDamage(float amount)
     {
         health -= amount;
-        
+
         if (health <= 0)
         {
             Destroy(gameObject);
