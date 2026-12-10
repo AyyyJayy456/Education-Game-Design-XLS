@@ -97,7 +97,19 @@ MonoBehaviour:
   textSpeed: 0.1
   onDialogStop:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 3927665001876096617, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
+        m_TargetAssemblyTypeName: EnemySpawning, Assembly-CSharp
+        m_MethodName: SetSpawning
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
   audioSource: {fileID: 0}
   speechBlip: {fileID: 0}
 --- !u!1 &7507985295321181648
