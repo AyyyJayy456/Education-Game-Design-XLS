@@ -100,8 +100,8 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 3927665001876096617, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
         m_TargetAssemblyTypeName: EnemySpawning, Assembly-CSharp
-        m_MethodName: SetSpawning
-        m_Mode: 6
+        m_MethodName: StartSpawning
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
