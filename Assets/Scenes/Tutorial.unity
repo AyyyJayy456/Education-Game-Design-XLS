@@ -3346,6 +3346,14 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: OpenResults
       objectReference: {fileID: 0}
+    - target: {fileID: 6030690474280847673, guid: 1f2860fedb51b704bae3d6a7cc2637ae, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 307
+      objectReference: {fileID: 0}
+    - target: {fileID: 6030690474280847673, guid: 1f2860fedb51b704bae3d6a7cc2637ae, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 201
+      objectReference: {fileID: 0}
     - target: {fileID: 6399569090015951798, guid: 1f2860fedb51b704bae3d6a7cc2637ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
