@@ -10,9 +10,17 @@ public class TCell : MonoBehaviour
     private float timer;
     private Collider2D targetCol;
 
+    [SerializeField]SpriteRenderer childSR;
+    [SerializeField]Sprite img1;
+    [SerializeField]Sprite img2;
+
     // Start is called before the first frame update
     void Start()
     {
+
+        if (Random.value < 0.5f) childSR.sprite = img1;
+        else childSR.sprite = img2;
+
         speed *= Random.Range(0.8f, 1.2f);
         if (Random.value < 0.5f) orbitSpeed = -orbitSpeed;
     }
