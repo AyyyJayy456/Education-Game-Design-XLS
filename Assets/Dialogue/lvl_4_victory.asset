@@ -87,5 +87,5 @@ MonoBehaviour:
     text: Over and out.
   - speakerName: 'Mission Control: '
     portrait: {fileID: 0}
-    text: "Updating your coordinates now lieutenant. Time to destroy the rest of
-      these Leukemia cells for good.\r"
+    text: "Updating your coordinates now lieutenant. The job's not over yet, valiant
+      rangers! No matter what comes next, we'll keep pushing forward!\r"
