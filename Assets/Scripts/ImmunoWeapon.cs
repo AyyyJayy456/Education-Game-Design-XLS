@@ -10,7 +10,7 @@ public class ImmunoWeapon : MonoBehaviour
     public GameManager gameManager;
     public float cooldown;
     private float nextUseTime;
-    static bool isUnlocked = false;
+    static bool isUnlocked = true;
     // Start is called before the first frame update
     void Start()
     {
