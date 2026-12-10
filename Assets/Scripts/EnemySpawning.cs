@@ -14,7 +14,6 @@ public class EnemySpawning : MonoBehaviour
 
     Vector2 spawnPoint;
 
-
     [Header("Spawn Settings")]
     [SerializeField] float cooldown = 2f;
     float actualCooldown;
@@ -27,25 +26,29 @@ public class EnemySpawning : MonoBehaviour
     [SerializeField] int maxEnemies = 10;
     [SerializeField] Transform enemyList;
 
-    [Header("Boundaries")]
+    [Header("Boundaries & Edge Padding")]
     [SerializeField] Transform wallOne;
     [SerializeField] Transform wallTwo;
     [SerializeField] Transform topBoundary;
+    [Tooltip("Inward margin from Left/Right walls for normal cells")]
+    [SerializeField] float normalEdgePadding = 0.6f;
+    [Tooltip("Extra inward margin so wide Receptor cells and their outer markers stay fully on screen")]
+    [SerializeField] float receptorEdgePadding = 1.5f;
 
     void Start()
     {
         enemyList = GameObject.Find("EnemyList").transform;
-        timeToSpawn = false;  
+        timeToSpawn = false;
 
         actualCooldown = cooldown / spawnRate;
         timer = 0;
     }
+
     public void StartSpawning()
     {
         keepSpawning = true;
         timeToSpawn = true;
     }
-
 
     void Update()
     {
@@ -63,25 +66,33 @@ public class EnemySpawning : MonoBehaviour
     {
         if (enemyPrefabs == null || enemyPrefabs.Length == 0) return;
 
-        RandomizeSpawn();
+        // 1. Choose which enemy to spawn FIRST so we know how wide it is
+        bool isReceptor = enemyPrefabs.Length > 1 && Random.value < receptorEnemyChance;
+        GameObject selectedPrefab = isReceptor ? enemyPrefabs[1] : enemyPrefabs[0];
 
-        // Choose which enemy to spawn based on probability
-        GameObject selectedPrefab = enemyPrefabs[0];
-        if (enemyPrefabs.Length > 1 && Random.value < receptorEnemyChance)
-        {
-            selectedPrefab = enemyPrefabs[1];
-        }
+        // 2. Apply wider horizontal margin for the big receptor cell
+        float padding = isReceptor ? receptorEdgePadding : normalEdgePadding;
+        RandomizeSpawn(padding);
 
         Instantiate(selectedPrefab, spawnPoint, Quaternion.identity, enemyList);
         timeToSpawn = false;
     }
 
-    void RandomizeSpawn()
+    void RandomizeSpawn(float edgePadding)
     {
         if (wallOne == null || wallTwo == null || topBoundary == null) return;
 
-        // Spawn along the top horizontal span between left and right boundary walls
-        float spawnX = Random.Range(Mathf.Min(wallOne.position.x, wallTwo.position.x), Mathf.Max(wallOne.position.x, wallTwo.position.x));
+        float minX = Mathf.Min(wallOne.position.x, wallTwo.position.x) + edgePadding;
+        float maxX = Mathf.Max(wallOne.position.x, wallTwo.position.x) - edgePadding;
+
+        // Safety clamp in case padding is ever larger than half the screen width
+        if (minX > maxX)
+        {
+            float centerX = (wallOne.position.x + wallTwo.position.x) * 0.5f;
+            minX = maxX = centerX;
+        }
+
+        float spawnX = Random.Range(minX, maxX);
         spawnPoint = new Vector2(spawnX, topBoundary.position.y);
     }
 

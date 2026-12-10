@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a778add16b8e2ce489631ab9c3cec62c, type: 3}
+  m_Name: lvl_4_victory
+  m_EditorClassIdentifier: 
+  pauseGameplay: 0
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  lines:
+  - speakerName: 'Mission Control: '
+    portrait: {fileID: 0}
+    text: "Lieutenant!? Lieutenant!? Do you copy? Communications have been properly
+      restored!\r"
+  - speakerName: 'Mission Control: '
+    portrait: {fileID: 0}
+    text: "We are now receiving reports of less leukemia cells in the bone marrow
+      entirely!\r"
+  - speakerName: 'Mission Control: '
+    portrait: {fileID: 0}
+    text: Excellent work Lieutenant 19CAR-1! Reinforcement is already here and is
+      now cleaning up the area for any more leukemia cells.
+  - speakerName: 'Mission Control: '
+    portrait: {fileID: 0}
+    text: "Captain GE would like to speak to you. Patching you through right now\u2026.\r"
+  - speakerName: 'Mission Control: '
+    portrait: {fileID: 0}
+    text: "Captain GE would like to speak to you. Patching you through right now\u2026.\r"
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: Marvelous work Lieutenant 19CAR-1! As we speak the body is rolling out
+      immune cells to clean up all of the cell debris.
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: ' It will take some time, but the body has started to signal the healthy
+      red blood cells within the bone marrow to start dividing.'
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: 'Soon enough the level of red blood cells will grow and return back to
+      normal. Allowing proper flow of oxygen to the rest of the body and curing exhaustion
+      along with it. '
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: "Me and the entire body are deeply honored and grateful for you and your
+      taskforce, Lieutenant 19CAR-1.\r"
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: Which leads me to proudly move you to a new taskforce. A taskforce of memory
+      cells.
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: " During the process of you and your fellow CAR-T cells dividing. The result
+      would either be an \u201CEffector Cell\u201D or a \u201CMemory Cell.\u201D"
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: "You have experienced and seen the effector cells as they are purely signaled
+      to destroy those pesky leukemia cells until they honorably burn out. Simply
+      because they have a higher concentration of c-BAF and c-MYC proteins.\r"
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: Memory Cells, however receive less of those proteins and instead of being
+      on the front lines. Acts like a way to preserve the information on how to identify
+      leukemia cells in the future.
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: "Which is why such an outstanding soldier like your lieutenant should be
+      on this taskforce. On standby, just in case your special talents are needed
+      again.\r"
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: There are still small areas within the bone marrow so that special semi-retirement
+      will have to wait for now.
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: ' I am redirecting you back to mission control. Thank you and it has been
+      a great honor to defend the body with you Lieutenant 19CAR-1.'
+  - speakerName: 'Captain GE: '
+    portrait: {fileID: 0}
+    text: Over and out.
+  - speakerName: 'Mission Control: '
+    portrait: {fileID: 0}
+    text: "Updating your coordinates now lieutenant. Time to destroy the rest of
+      these Leukemia cells for good.\r"

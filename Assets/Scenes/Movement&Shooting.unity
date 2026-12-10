@@ -389,6 +389,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2075241126}
+  - {fileID: 831267512}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &300886322
@@ -699,7 +700,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 253765887}
     m_Modifications:
     - target: {fileID: 63952716895740283, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: spawner
@@ -728,11 +729,11 @@ PrefabInstance:
     - target: {fileID: 63952716895740283, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: introDialogue
       value: 
-      objectReference: {fileID: 11400000, guid: f0fd4030ecc49d245865f13d5e57f298, type: 2}
+      objectReference: {fileID: 11400000, guid: c17916c23011f7a45aa0e0d2d05c0763, type: 2}
     - target: {fileID: 63952716895740283, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: victoryDialogue
       value: 
-      objectReference: {fileID: 11400000, guid: b7808d8e9d87daf4f8be39fac90d2863, type: 2}
+      objectReference: {fileID: 11400000, guid: 1f23c5d0ba2681c47bf28a7c7143000a, type: 2}
     - target: {fileID: 63952716895740283, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: resultsStatsText
       value: 
@@ -743,11 +744,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 63952716895740283, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: failureRequirement
-      value: 99
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 63952716895740283, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: victoryRequirement
-      value: 99
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 3604865595469002668, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: m_LocalPosition.x
@@ -803,7 +804,7 @@ PrefabInstance:
       objectReference: {fileID: 2075241126}
     - target: {fileID: 3927665001876096617, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3927665001876096617, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: topBoundary
@@ -811,11 +812,11 @@ PrefabInstance:
       objectReference: {fileID: 1409172953}
     - target: {fileID: 3927665001876096617, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: keepSpawning
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3927665001876096617, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: receptorEnemyChance
-      value: 0.293
+      value: 0.257
       objectReference: {fileID: 0}
     - target: {fileID: 3927665001876096617, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: enemyPrefabs.Array.size
@@ -837,6 +838,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6140297670706280248, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -853,7 +858,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 759079541}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 43a1ed89b1ebdbf4585d902c1fc097e5, type: 3}
   m_Name: 
@@ -1546,7 +1551,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1931882666
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1785,6 +1790,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2919124137469717404, guid: 1f2860fedb51b704bae3d6a7cc2637ae, type: 3}
+      propertyPath: onDialogStop.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 831267513}
     - target: {fileID: 4098222458443184631, guid: 1f2860fedb51b704bae3d6a7cc2637ae, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -1902,8 +1911,4 @@ SceneRoots:
   - {fileID: 31370153}
   - {fileID: 1931882667}
   - {fileID: 1540508337}
-  - {fileID: 759079541}
   - {fileID: 253765887}
-  - {fileID: 2031085352}
-  - {fileID: 1050691760}
-  - {fileID: 1034147911}
