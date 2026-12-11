@@ -7,6 +7,7 @@ public class TutorialManager : MonoBehaviour
     public DialogueSequence introMovePrompt;      // Welcome + WASD move prompt
     public DialogueSequence aimPrompt;            // "Satisfactory..." + mouse aim prompt
     public DialogueSequence shootPrompt;          // "Excellent..." + shoot practice cell prompt
+    public DialogueSequence immunoShotPrompt;     // Immuno Shot ('E' key) practice prompt
     public DialogueSequence bigCellPuzzlePrompt;  // "Excellent job! Oh wow. How did it get here?..."
     public DialogueSequence retryPrompt;          // Optional: "It slipped past you! Try again, soldier."
     public DialogueSequence tutorialComplete;     // "Excellent work! This marks your completion... Dismissed."
@@ -64,8 +65,12 @@ public class TutorialManager : MonoBehaviour
             yield return null;
         }
 
-        // --- STEP 3: Practice Cell (Spawns at top, respawns if breached) ---
+        // --- STEP 3: Practice Cell (Standard Shot) ---
         yield return PlayAndWaitForDialogue(shootPrompt);
+        yield return SpawnAndWaitForDefeat(practiceLeukemiaPrefab, playIntroBeforeCombat: false);
+
+        // --- STEP 3B: Practice Cell (Immuno Shot 'E' Key) ---
+        yield return PlayAndWaitForDialogue(immunoShotPrompt);
         yield return SpawnAndWaitForDefeat(practiceLeukemiaPrefab, playIntroBeforeCombat: false);
 
         // --- STEP 4: Big Leukemia Cell (Appears first -> Dialogue -> Respawns if breached) ---

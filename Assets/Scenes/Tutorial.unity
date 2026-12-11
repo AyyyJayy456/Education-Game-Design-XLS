@@ -3585,6 +3585,7 @@ MonoBehaviour:
   introMovePrompt: {fileID: 11400000, guid: f0fd4030ecc49d245865f13d5e57f298, type: 2}
   aimPrompt: {fileID: 11400000, guid: 65d7e3b9dfd889f4aa049137deb46a78, type: 2}
   shootPrompt: {fileID: 11400000, guid: 0c9385624bd6529408c8f3fc6a85f550, type: 2}
+  immunoShotPrompt: {fileID: 11400000, guid: 4598b0b7df13a814a908d8f0f402b54d, type: 2}
   bigCellPuzzlePrompt: {fileID: 11400000, guid: 774ec7b1164010b4a9b44bf6559bf7d7, type: 2}
   retryPrompt: {fileID: 0}
   tutorialComplete: {fileID: 11400000, guid: c689e56f516fd294582dfdd7f2d14764, type: 2}
