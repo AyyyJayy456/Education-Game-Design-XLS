@@ -2013,7 +2013,7 @@ PrefabInstance:
       objectReference: {fileID: 831267513}
     - target: {fileID: 4052508465590824320, guid: 1f2860fedb51b704bae3d6a7cc2637ae, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4098222458443184631, guid: 1f2860fedb51b704bae3d6a7cc2637ae, type: 3}
       propertyPath: m_Sprite
