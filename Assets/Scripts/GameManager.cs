@@ -40,6 +40,18 @@ public class GameManager : MonoBehaviour
 
     private bool isGameOver = false;
 
+    [Header("SFX")]
+    [SerializeField] AudioClip winSound;
+    [SerializeField] AudioClip loseSound;
+    [SerializeField] AudioClip breachSound;
+    [SerializeField] AudioClip killSound;
+
+    AudioSource audioSource;
+    private void Awake()
+    {
+        audioSource = GetComponent<AudioSource>();
+    }
+
     private void Start()
     {
         if (!DialogueV2.IsDialogueActive)
@@ -116,6 +128,7 @@ public class GameManager : MonoBehaviour
     {
         if (isGameOver) return;
 
+        audioSource.PlayOneShot(killSound);
         enemiesKilled++;
         UpdateUI();
 
@@ -129,6 +142,7 @@ public class GameManager : MonoBehaviour
     {
         if (isGameOver) return;
 
+        audioSource.PlayOneShot(breachSound);
         enemiesBreached++;
         UpdateUI();
 
@@ -182,6 +196,7 @@ public class GameManager : MonoBehaviour
         if (failurePanel != null)
         {
             failurePanel.SetActive(true);
+            audioSource.PlayOneShot(loseSound);
         }
         else
         {
@@ -234,6 +249,8 @@ public class GameManager : MonoBehaviour
             Debug.Log("[GameManager] Victory! Quota satisfied.");
 
         Time.timeScale = 0f;
+
+        audioSource.PlayOneShot(winSound);
     }
     public void ForceTutorialVictory()
     {
