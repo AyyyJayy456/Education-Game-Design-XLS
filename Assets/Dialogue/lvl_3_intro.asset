@@ -12,25 +12,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a778add16b8e2ce489631ab9c3cec62c, type: 3}
   m_Name: lvl_3_intro
   m_EditorClassIdentifier: 
-  pauseGameplay: 0
+  pauseGameplay: 1
   autoAdvance: 0
   autoAdvanceDelay: 3
   lines:
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: 'You are now entering the compromised area. '
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: "We are getting reports of potentially more leukemia cells up ahead, but
       the data isn\u2019t clear enough.\r"
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: "The mission is the same as before, but you need to be more vigilant and
       prevent less leukemia cells from getting past you.\r"
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: "We can\u2019t afford to lose any momentum while fighting as it can lead
       to a chance of more leukemia cells being able to divide.\r"
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: " You have the ok to continue forward. Goodluck lieutenant.\r"

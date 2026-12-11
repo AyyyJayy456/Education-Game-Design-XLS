@@ -12,46 +12,46 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a778add16b8e2ce489631ab9c3cec62c, type: 3}
   m_Name: lvl_2_intro
   m_EditorClassIdentifier: 
-  pauseGameplay: 0
+  pauseGameplay: 1
   autoAdvance: 0
   autoAdvanceDelay: 3
   lines:
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: 'Lieutenant  19CAR-1, Do you copy?
 
 '
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: 'From our recent reports, you are in a known area with an abundance of
       Leukemia cells and it is close to becoming another compromised zone.
 
 '
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: 'From our recent reports, you are in a known area with an abundance of
       Leukemia cells and it is close to becoming another compromised zone.
 
 '
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: 'Our normal T cell soldiers have been attempting to destroy these cells,
       but the area just has so many Leukemia cells that after so long our men experience
       T-Cell Exhaustion.
 
-      
+
 
 '
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: "After prolonged simulation from fighting the leukemia cells. The T cell
       soldiers start to lose their ability to fight off the leukemia cells through
       cell devision. \r\n"
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: But! You are more than equipped to handle the abundance of Leukemia cells
       without experiencing T-Cell Exhaustion.
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: Similar to your last mission. Clear out and prevent the Leukemia cells
       from breaching further into the bone marrow.

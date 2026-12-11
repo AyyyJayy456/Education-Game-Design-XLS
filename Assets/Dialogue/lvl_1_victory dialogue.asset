@@ -17,11 +17,11 @@ MonoBehaviour:
   autoAdvanceDelay: 3
   lines:
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: "We are starting to see projections of the healthy number of red blood
       cells finally being released. Great Job!\r"
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: Updating your intel with more scanned areas of overcrowding and possible
       heavy leukemia cell activity. Go out and eliminate the more future threats,
       Mission Control out.

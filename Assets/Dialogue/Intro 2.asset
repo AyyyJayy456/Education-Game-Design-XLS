@@ -17,24 +17,24 @@ MonoBehaviour:
   autoAdvanceDelay: 3
   lines:
   - speakerName: 'Captain GE:'
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f0dbe36c0b34f1048920ed879e225790, type: 3}
     text: "Excellent, looks like most of your motor functions are in order. Now for
       some practice.\r"
   - speakerName: 'Captain GE:'
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f0dbe36c0b34f1048920ed879e225790, type: 3}
     text: "This is a leukemia cell. You will be sent on various missions to eliminate
       them throughout the bone marrow. \r"
   - speakerName: 'Captain GE:'
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f0dbe36c0b34f1048920ed879e225790, type: 3}
     text: "If left unchecked, it could lead to the leukemia cell dividing and cause
       overcrowding. Which will take up all the space for normal new healthy red blood
       cells to grow.\r \r"
   - speakerName: 'Captain GE:'
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f0dbe36c0b34f1048920ed879e225790, type: 3}
     text: "This can lead to the muscles or the body over all to be starved of oxygen.
       Since red blood cells carry oxygen from the lungs throughout the rest of the
       body.\r \r"
   - speakerName: 'Captain GE:'
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f0dbe36c0b34f1048920ed879e225790, type: 3}
     text: "Press and hold down right click to shoot and blast the cell upwards off
       the screen\r \r"

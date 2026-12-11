@@ -17,17 +17,17 @@ MonoBehaviour:
   autoAdvanceDelay: 3
   lines:
   - speakerName: 'Captain GE: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f0dbe36c0b34f1048920ed879e225790, type: 3}
     text: 'Satisfactory. '
   - speakerName: 'Captain GE: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f0dbe36c0b34f1048920ed879e225790, type: 3}
     text: "Now let us test your aim, soldier. You should see what appears to be a
       normal cell, but after implantation of a special gene. You will be able to
       recognize that the cell is in fact a leukemia cell.\r"
   - speakerName: 'Captain GE: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f0dbe36c0b34f1048920ed879e225790, type: 3}
     text: "Your main goal is to prevent these leukemia cells from multiplying and
       thus, causing overcrowding.\r\n\r"
   - speakerName: 'Captain GE: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f0dbe36c0b34f1048920ed879e225790, type: 3}
     text: Move the mouse in order to aim

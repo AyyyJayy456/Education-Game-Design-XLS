@@ -12,36 +12,36 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a778add16b8e2ce489631ab9c3cec62c, type: 3}
   m_Name: lvl_1_intro
   m_EditorClassIdentifier: 
-  pauseGameplay: 0
+  pauseGameplay: 1
   autoAdvance: 0
   autoAdvanceDelay: 3
   lines:
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: 'Lieutenant  19CAR-1, do you copy?
 
 '
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: "We have been overwhelmed with the amount of Leukemia cells within the
       bone marrow. \r\n"
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: It is getting harder and harder for us to eliminate these cells due to
       their cunning ability to adapt to us.
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: They must have adapted a way to slim pass our process of detection somehow.
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: "That\u2019s where you and your division come in cadet. "
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: With those, Chimeric Antigen Receptors. You can attach yourself to them
       and immediately access their cell membrane. When you find that marker, that
       is your call to eliminate that leukemia cell in disguise.
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: "You should be arriving in the infested area soon. Clear all of those leukemia
       cells out and make sure they don\u2019t overcrowd the area. Mission Control
       Out.  "

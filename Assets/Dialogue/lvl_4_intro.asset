@@ -12,35 +12,35 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a778add16b8e2ce489631ab9c3cec62c, type: 3}
   m_Name: lvl_4_intro
   m_EditorClassIdentifier: 
-  pauseGameplay: 0
+  pauseGameplay: 1
   autoAdvance: 0
   autoAdvanceDelay: 3
   lines:
   - speakerName: 'Captain GE: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f0dbe36c0b34f1048920ed879e225790, type: 3}
     text: "As expected\u2026.There are leukemia cells all over the place!"
   - speakerName: 'Captain GE: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f0dbe36c0b34f1048920ed879e225790, type: 3}
     text: This is no time to get complacent! The mission is the same as always eliminating
       all the leukemia cells. Preventing them from breaching through and causing
       more damage to the bone marrow!
   - speakerName: 'Captain GE: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f0dbe36c0b34f1048920ed879e225790, type: 3}
     text: This is no time to get complacent! The mission is the same as always eliminating
       all the leukemia cells. Preventing them from breaching through and causing
       more damage to the bone marrow!
   - speakerName: 'Captain GE: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f0dbe36c0b34f1048920ed879e225790, type: 3}
     text: ".....Backup is\u2026\u2026\u2026*static*"
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: "Lieutenant?!....*static*.....Communication signal is\u2026*static*.....Breaking
       up.\r"
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: "*static*.....Continue to\u2026.Push forward lieutenant! *static*"
   - speakerName: 'Mission Control: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 90e335d94cf9ccf4b80e1622480f32d6, type: 3}
     text: "We\u2026.won\u2019t be able\u2026\u2026.To provide much guidance *static*..
       but\u2026..Prevent any more\u2026..Leukemia cells from pushing forward\u2026*static*\u2026More
       back up is enroute!\r"
