@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 3604865595469002668}
   - component: {fileID: 63952716895740283}
   - component: {fileID: 3927665001876096617}
+  - component: {fileID: 8522041754667192}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -45,8 +46,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e2610ae53931b1547a818a135944ed46, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  enemiesKilled: 0
+  enemiesBreached: 0
   victoryRequirement: 5
   failureRequirement: 5
+  killedText: {fileID: 0}
+  breachedText: {fileID: 0}
+  victoryPanel: {fileID: 0}
+  failurePanel: {fileID: 0}
+  spawner: {fileID: 0}
+  introDialogue: {fileID: 0}
+  victoryDialogue: {fileID: 0}
+  resultsPanel: {fileID: 0}
+  resultsTitleText: {fileID: 0}
+  resultsStatsText: {fileID: 0}
+  winSound: {fileID: 8300000, guid: 3099284c63266b14a8702feaa8418ec7, type: 3}
+  loseSound: {fileID: 8300000, guid: fe4710afc6b99204c94a55a41f336399, type: 3}
+  breachSound: {fileID: 8300000, guid: 10bf4bfe4f8717b43a0df9f3737f156b, type: 3}
+  killSound: {fileID: 8300000, guid: 1c9787d937494ac42a673acd890c8fc2, type: 3}
 --- !u!114 &3927665001876096617
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -59,11 +76,111 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 43a1ed89b1ebdbf4585d902c1fc097e5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  prefab: {fileID: 6366352855619422309, guid: dba8b0e4695299a47aaaf615c52cf427, type: 3}
+  enemyPrefabs: []
+  receptorEnemyChance: 0.35
   cooldown: 4
   spawnRate: 1
+  keepSpawning: 0
   maxEnemies: 20
   enemyList: {fileID: 0}
   wallOne: {fileID: 0}
   wallTwo: {fileID: 0}
   topBoundary: {fileID: 0}
+  normalEdgePadding: 0.6
+  receptorEdgePadding: 1.5
+--- !u!82 &8522041754667192
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6140297670706280248}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

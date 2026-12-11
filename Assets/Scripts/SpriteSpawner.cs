@@ -34,7 +34,7 @@ public class SpriteSpawner : MonoBehaviour
         //spawn a new sorites between every 3 and 7 seconds
         if (timer <= 0)
         {
-            timer = Random.Range(3f, 7f);
+            timer = Random.Range(2f, 7f);
 
             GameObject currentSprite = sprites[Random.Range(0, sprites.Count)];
 
@@ -55,30 +55,6 @@ public class SpriteSpawner : MonoBehaviour
                     break;
 
             }
-            ////get the direction from the spawn position to the center of the screen
-            //Vector3 direction = (this.transform.position - spawnPosition).normalized;
-            //Quaternion rotation = Quaternion.LookRotation(Vector3.forward, direction);
-
-            ////create an empty first, attach the sprite to it, then set the position and rotation of the empty to the spawn position and rotation
-            //GameObject empty = new GameObject(currentSprite.name);
-            //empty.transform.position = spawnPosition;
-            //empty.transform.rotation = rotation;
-
-
-
-
-            //GameObject spawnedSprite = Instantiate(currentSprite, Vector3.zero, Quaternion.identity);
-
-            //spawnedSprite.transform.parent = empty.transform;
-            //spawnedSprite.SetActive(true);
-
-            ////make the sprite move in that direction for 10 seconds then delete
-            //direction.z = 0;
-            //spawnedSprite.GetComponent<Rigidbody2D>().velocity = direction * 2f;
-            //StartCoroutine(DeleteSprite(empty));
-
-
-
 
             //get the direction from the spawn position to the center of the screen
             Vector3 direction = (this.transform.position - spawnPosition).normalized;
