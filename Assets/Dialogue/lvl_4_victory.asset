@@ -56,7 +56,7 @@ MonoBehaviour:
     text: Which leads me to proudly move you to a new taskforce. A taskforce of memory
       cells.
   - speakerName: 'Captain GE: '
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f0dbe36c0b34f1048920ed879e225790, type: 3}
     text: " During the process of you and your fellow CAR-T cells dividing. The result
       would either be an \u201CEffector Cell\u201D or a \u201CMemory Cell.\u201D"
   - speakerName: 'Captain GE: '
