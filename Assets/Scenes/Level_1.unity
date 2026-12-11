@@ -915,6 +915,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 63952716895740283, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
+      propertyPath: homingSpawnChance
+      value: 0.788
+      objectReference: {fileID: 0}
+    - target: {fileID: 63952716895740283, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: failureRequirement
       value: 20
       objectReference: {fileID: 0}
@@ -922,6 +926,22 @@ PrefabInstance:
       propertyPath: victoryRequirement
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 63952716895740283, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
+      propertyPath: receptorSpawnChance
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 63952716895740283, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
+      propertyPath: levelEnemyPrefabs.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 63952716895740283, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
+      propertyPath: levelEnemyPrefabs.Array.data[0]
+      value: 
+      objectReference: {fileID: 2252699317236903268, guid: 8845d321ec88b7b4c80d9de92f6f2dcc, type: 3}
+    - target: {fileID: 63952716895740283, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
+      propertyPath: levelEnemyPrefabs.Array.data[1]
+      value: 
+      objectReference: {fileID: 3515859221617517992, guid: 09164e012ce6ea244b1c98dc3c37cb43, type: 3}
     - target: {fileID: 3604865595469002668, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -996,7 +1016,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3927665001876096617, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: enemyPrefabs.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 3927665001876096617, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: enemyPrefabs.Array.data[0]
@@ -1006,6 +1026,10 @@ PrefabInstance:
       propertyPath: enemyPrefabs.Array.data[1]
       value: 
       objectReference: {fileID: 2252699317236903268, guid: 8845d321ec88b7b4c80d9de92f6f2dcc, type: 3}
+    - target: {fileID: 3927665001876096617, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
+      propertyPath: enemyPrefabs.Array.data[2]
+      value: 
+      objectReference: {fileID: 3515859221617517992, guid: 09164e012ce6ea244b1c98dc3c37cb43, type: 3}
     - target: {fileID: 6140297670706280248, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: m_Name
       value: GameManager

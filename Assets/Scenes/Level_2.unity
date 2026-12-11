@@ -917,7 +917,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3927665001876096617, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: receptorEnemyChance
-      value: 0.331
+      value: 0.253
       objectReference: {fileID: 0}
     - target: {fileID: 3927665001876096617, guid: b8932baed72464441ad4db748abe2cb2, type: 3}
       propertyPath: enemyPrefabs.Array.size
